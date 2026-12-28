@@ -40,7 +40,7 @@ export function Footer() {
           <ul className="space-y-2 text-sm text-white/75">
             <li className="flex items-start gap-2">
               <Phone size={16} className="mt-0.5 shrink-0 text-gold" />
-              <span>+91 85907 67916</span>
+              <span>+91 98957 82916</span>
             </li>
             <li className="flex items-start gap-2">
               <MapPin size={16} className="mt-0.5 shrink-0 text-gold" />
